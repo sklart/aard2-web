@@ -2,13 +2,13 @@
   {
     "name": "slobj",
     "repo": "https://github.com/sklart/slobj.git",
-    "sha": "b4377dc3df98998596e40659b6acfc3adefe59fe",
-    "describe": "0.13"
+    "sha": "6515e9c8eb81f278039a14da25997a84e11db8b4",
+    "describe": "0.12-11-g6515e9c"
   },
   {
     "name": "slobber",
     "repo": "https://github.com/sklart/slobber.git",
-    "sha": "cd6a1ea7f045a8576fbe529b459ba2fea537e3fb",
-    "describe": "0.12"
+    "sha": "91d458e0aeb082bfa8cbb08c512cf8dfb0d70d9f",
+    "describe": "0.11-19-g91d458e"
   }
 ]
